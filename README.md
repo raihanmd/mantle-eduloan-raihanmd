@@ -17,32 +17,59 @@
 - [x] Make Payment
 - [x] Check Default
 
+---
+
 ## Screenshots
 
-- Deploy
-  ![01_deploy](screenshots/01_deploy.png)
-- Deposit fund
-  ![02_deposit_fund](screenshots/02_deposit_fund.png)
-- Get contract balance after deposit
-  ![03_get_contract_balance](screenshots/03_get_contract_balance.png)
-- Apply loan
-  ![04_apply_loan](screenshots/04_apply_loan.png)
-- Get loan detail
-  ![05_get_loan_detail](screenshots/05_get_loan_detail.png)
-- Approve loan
-  ![06_approve_loan](screenshots/06_approve_loan.png)
-- Dirbuse loan
-  ![07_dirbuse_loan](screenshots/07_dirbuse_loan.png)
-- Get loan detail after dirbuse
-  ![08_get_loan_detail](screenshots/08_get_loan_detail.png)
-- Make payment
-  ![09_make_payment](screenshots/09_make_payment.png)
-- Get contarct balance after payment
-  ![10_get_contract_balance](screenshots/10_get_contract_balance.png)
-- Withdraw fund
-  ![11_withdraw_fund](screenshots/11_withdraw_fund.png)
-- Get contract balance after withdraw
-  ![12_get_contract_balance](screenshots/12_get_contract_balance.png)
+### 1. Deploy
+
+![01_deploy](screenshots/01_deploy.png)
+
+### 2. Deposit fund
+
+![02_deposit_fund](screenshots/02_deposit_fund.png)
+
+### 3. Get contract balance after deposit
+
+![03_get_contract_balance](screenshots/03_get_contract_balance.png)
+
+### 4. Apply loan
+
+![04_apply_loan](screenshots/04_apply_loan.png)
+
+### 5. Get loan detail
+
+![05_get_loan_detail](screenshots/05_get_loan_detail.png)
+
+### 6. Approve loan
+
+![06_approve_loan](screenshots/06_approve_loan.png)
+
+### 7. Dirbuse loan
+
+![07_dirbuse_loan](screenshots/07_dirbuse_loan.png)
+
+### 8. Get loan detail after dirbuse
+
+![08_get_loan_detail](screenshots/08_get_loan_detail.png)
+
+### 9. Make payment
+
+![09_make_payment](screenshots/09_make_payment.png)
+
+### 10. Get contract balance after payment
+
+![10_get_contract_balance](screenshots/10_get_contract_balance.png)
+
+### 11. Withdraw fund
+
+![11_withdraw_fund](screenshots/11_withdraw_fund.png)
+
+### 12. Get contract balance after withdraw
+
+![12_get_contract_balance](screenshots/12_get_contract_balance.png)
+
+---
 
 ## How to Test
 
